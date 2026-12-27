@@ -552,3 +552,5 @@ km/h = km/h
 10 s = 10 mp
 20 s = 20 mp
 Auto = Auto
+Panel shadows = Panelárnyékok
+Soft shadows under the bar and panels = Puha árnyékok a sáv és a panelek alatt

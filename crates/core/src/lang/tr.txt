@@ -554,3 +554,5 @@ km/h = km/h
 10 s = 10 sn
 20 s = 20 sn
 Auto = Otomatik
+Panel shadows = Panel gölgeleri
+Soft shadows under the bar and panels = Çubuk ve panellerin altında yumuşak gölgeler

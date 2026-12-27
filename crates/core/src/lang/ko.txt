@@ -553,3 +553,5 @@ km/h = km/h
 10 s = 10초
 20 s = 20초
 Auto = 자동
+Panel shadows = 패널 그림자
+Soft shadows under the bar and panels = 바와 패널 아래 부드러운 그림자

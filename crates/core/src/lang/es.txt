@@ -554,3 +554,5 @@ km/h = km/h
 10 s = 10 s
 20 s = 20 s
 Auto = Auto
+Panel shadows = Sombras de paneles
+Soft shadows under the bar and panels = Sombras suaves bajo la barra y los paneles
