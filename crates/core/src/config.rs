@@ -159,6 +159,8 @@ pub struct General {
     pub clips_key: bool,
     pub clock: Clock,
     pub week_starts_monday: bool,
+    /// One slider in Quick Settings sets every screen to the same level.
+    pub sync_brightness: bool,
     pub welcomed: bool,
     /// Ask GitHub for new versions.
     pub updates: bool,
@@ -315,6 +317,7 @@ impl Default for General {
             clips_key: true,
             clock: Clock::Auto,
             week_starts_monday: true,
+            sync_brightness: false,
             welcomed: false,
             updates: true,
         }

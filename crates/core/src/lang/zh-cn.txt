@@ -554,3 +554,5 @@ km/h = km/h
 10 s = 10 秒
 20 s = 20 秒
 Auto = 自动
+Sync screen brightness = 同步调节屏幕亮度
+One slider sets every screen at once = 一个滑条同时调节所有屏幕

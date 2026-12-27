@@ -537,10 +537,21 @@ impl App {
                 self.dirty |= topic::SOUND;
             }
             Slide::Brightness(m) => {
-                for x in self.st.screens.iter_mut().filter(|x| x.monitor == *m) {
-                    x.level = v;
+                if self.st.cfg.general.sync_brightness {
+                    // One slider for the whole machine: every screen takes the same level.
+                    let all: Vec<isize> = self.st.screens.iter().map(|s| s.monitor).collect();
+                    for x in self.st.screens.iter_mut() {
+                        x.level = v;
+                    }
+                    for m in all {
+                        let _ = self.to.light.send(smooth_platform::power::Cmd::Set(m, v));
+                    }
+                } else {
+                    for x in self.st.screens.iter_mut().filter(|x| x.monitor == *m) {
+                        x.level = v;
+                    }
+                    let _ = self.to.light.send(smooth_platform::power::Cmd::Set(*m, v));
                 }
-                let _ = self.to.light.send(smooth_platform::power::Cmd::Set(*m, v));
                 self.dirty |= topic::SOUND;
             }
             Slide::Seek => {

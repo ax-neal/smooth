@@ -551,3 +551,5 @@ km/h = км/ч
 10 s = 10 с
 20 s = 20 с
 Auto = Авто
+Sync screen brightness = Синхронная яркость
+One slider sets every screen at once = Один ползунок задаёт яркость всех экранов

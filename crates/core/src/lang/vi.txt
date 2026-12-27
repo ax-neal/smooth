@@ -555,3 +555,5 @@ km/h = km/h
 10 s = 10 giây
 20 s = 20 giây
 Auto = Tự động
+Sync screen brightness = Đồng bộ độ sáng
+One slider sets every screen at once = Một thanh trượt chỉnh mọi màn hình cùng lúc

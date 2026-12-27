@@ -552,3 +552,5 @@ km/h = km/h
 10 s = 10 s
 20 s = 20 s
 Auto = Auto
+Sync screen brightness = Synchroniser la luminosité
+One slider sets every screen at once = Un curseur règle tous les écrans à la fois
